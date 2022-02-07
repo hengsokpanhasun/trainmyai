@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "trainmyai"
+version = "0.1.0"
+description = "A from-scratch language-model training and self-improvement framework: autograd, a decoder transformer, RAG, web crawl, and self-correction."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "Sun Hengsokpanha" }]
+keywords = ["machine-learning", "transformer", "autograd", "language-model", "rag", "from-scratch", "numpy"]
+dependencies = ["numpy>=1.21"]
+
+[project.scripts]
+trainmyai = "trainmyai.train:main"
+
+[tool.setuptools.packages.find]
+include = ["trainmyai*"]
